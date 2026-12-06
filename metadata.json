@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix ForestGuard AI",
+  "description": "Satellite monitoring, explainable cause analysis, and inspection prioritization platform for Uzbekistan forest protection — Uzspace Hackathon 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

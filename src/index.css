@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --fg-primary-dark: #163D2B;
+    --fg-green: #287A4B;
+    --fg-light-green: #E8F5EC;
+    --fg-bg: #F5F7F6;
+    --fg-card: #FFFFFF;
+    --fg-text: #17251D;
+    --fg-muted: #64748B;
+  }
+
+  body {
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    background-color: #F5F7F6;
+    color: #17251D;
+  }
+
+  .dark body {
+    background-color: #0D1511;
+    color: #EDF3EF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono, code, pre {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean Leaflet overrides for ForestGuard GIS UI */
+.leaflet-container {
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  background-color: #E2EAE5;
+}
+
+.dark .leaflet-container {
+  background-color: #131E18;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  background: rgba(255, 255, 255, 0.78) !important;
+  color: #475569 !important;
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(15, 23, 20, 0.82) !important;
+  color: #94A3B8 !important;
+}
+
+.fg-hatched-polygon {
+  fill: url(#fg-hatch-gray) !important;
+}
+
+/* Print layout for reports */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
